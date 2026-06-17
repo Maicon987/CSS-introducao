@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-      <section id="center">
+      <section id="center" className={count > 9 ? 'high-count' : ''}>
         
         <div>
           <h1>Começar</h1>
